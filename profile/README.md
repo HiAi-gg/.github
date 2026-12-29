@@ -12,6 +12,12 @@ Open-source tools for teams working with AI agents. Share knowledge, trace agent
 
 Using **DeepSeek Harness**? [Open DocsMint in the sidebar](https://github.com/HiAi-gg/dsh-docsmint) and give your agent five tools for working with your documents.
 
+## [HiAi-Check](https://hiai.gg/check) · Media review
+
+Check a video, a photo, or a carousel in posting order before you publish. Files and notes stay on your device.
+
+[Open in browser](https://hiai.gg/check) · [Android app](https://hiai.gg/check/apk) · [Offline app and source code](https://hiai.gg/check/downloads/HiAi-Check-0.2.2-source.zip)
+
 ## Libraries
 
 - **[HiAi UI](https://github.com/HiAi-gg/hiai-ui)** provides reusable Svelte 5 components and design tokens built with Tailwind CSS 4 and Bits UI.
