@@ -1,18 +1,21 @@
 # HiAi
 
-Open-source tools for teams working with AI agents. Give agents access to shared knowledge, set limits on what they can do, and trace what happened when a task goes wrong.
+Open-source tools for teams working with AI agents. Share knowledge, trace agent runs, and control access to your tools.
 
-[HiAi](https://hiai.gg) · [DocsMint Cloud](https://docsmint.com) · [Agent Plugins](https://agent-plugins.org/) · [Contact](mailto:hiai@webs.cool)
+[HiAi.gg](https://hiai.gg) · [Contact](mailto:hiai@webs.cool)
 
-## Start here
-
-| Project | What you can do |
+| Preview | Project |
 | --- | --- |
-| **[DocsMint](https://github.com/HiAi-gg/docsmint)** | Self-host a knowledge base where people write in Markdown or a rich editor and agents search and edit the same documents through MCP or REST. |
-| **[HiAi Connect](https://github.com/HiAi-gg/hiai-connect)** | Connect an account once, choose which resources an agent can access, and decide which actions need your approval. |
-| **[HiAi Observe](https://github.com/HiAi-gg/hiai-observe)** | Investigate failures with LLM traces, application errors, logs, and uptime checks in one place. |
+| [<img src="https://raw.githubusercontent.com/HiAi-gg/docsmint/main/docs/assets/editor-light.webp" width="340" alt="DocsMint editor with folders, tags, and a document table">](https://github.com/HiAi-gg/docsmint) | **[DocsMint](https://github.com/HiAi-gg/docsmint)** <br> [![Knowledge base](https://img.shields.io/badge/Knowledge%20base-087F73?style=flat)](https://github.com/HiAi-gg/docsmint) <br> Write in Markdown or a rich editor. Let agents search and update the same documents through MCP or REST. Host it yourself or use [DocsMint Cloud](https://docsmint.com). |
+| [<img src="https://raw.githubusercontent.com/HiAi-gg/hiai-observe/main/docs/images/dashboard.png" width="340" alt="HiAi Observe monitoring dashboard">](https://github.com/HiAi-gg/hiai-observe) | **[HiAi Observe](https://github.com/HiAi-gg/hiai-observe)** <br> [![Observability](https://img.shields.io/badge/Observability-5256B6?style=flat)](https://github.com/HiAi-gg/hiai-observe) <br> Trace a failed agent run, check model costs, and investigate errors alongside logs and uptime data. Works with OpenTelemetry and Sentry SDKs. |
+| [<img src="https://raw.githubusercontent.com/HiAi-gg/hiai-connect/main/docs/rules.png" width="340" alt="HiAi Connect rules for automatic, approval-only, and blocked actions">](https://github.com/HiAi-gg/hiai-connect) | **[HiAi Connect](https://github.com/HiAi-gg/hiai-connect)** <br> [![Access control](https://img.shields.io/badge/Access%20control-2267AB?style=flat)](https://github.com/HiAi-gg/hiai-connect) <br> Connect an account once. Choose which resources an agent can use and which actions run automatically, require approval, or stay blocked. |
 
 Using **DeepSeek Harness**? [Open DocsMint in the sidebar](https://github.com/HiAi-gg/dsh-docsmint) and give your agent five tools for working with your documents.
+
+## Libraries
+
+- **[HiAi UI](https://github.com/HiAi-gg/hiai-ui)** provides reusable Svelte 5 components and design tokens built with Tailwind CSS 4 and Bits UI.
+- **[HiAi SDK](https://github.com/HiAi-gg/hiai-sdk)** provides TypeScript schemas, an HTTP client, and server utilities for HiAi applications.
 
 ## Portable agent plugins
 
@@ -22,10 +25,7 @@ Package skills, MCP servers, and CLI tools for reuse across compatible coding ag
 2. [Build a plugin](https://github.com/HiAi-gg/agent-plugins-builder) from an existing agent setup or a configuration file.
 3. [Run Plugin Doctor](https://github.com/HiAi-gg/agent-plugins-doctor) to catch compatibility issues and fix common packaging errors before release.
 
-## Libraries
-
-- **[HiAi UI](https://github.com/HiAi-gg/hiai-ui)** provides reusable Svelte 5 components and design tokens built with Tailwind CSS 4 and Bits UI.
-- **[HiAi SDK](https://github.com/HiAi-gg/hiai-sdk)** provides TypeScript schemas, an HTTP client, and server utilities for HiAi applications.
+[Explore the plugin format](https://agent-plugins.org/)
 
 <details>
 <summary>Archived projects</summary>
