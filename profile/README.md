@@ -1,98 +1,39 @@
-# HiAi.gg
+# HiAi
 
-**Practical open-source tools for AI-native software and agent workflows.**
+Open-source tools for teams working with AI agents. Give agents access to shared knowledge, set limits on what they can do, and trace what happened when a task goes wrong.
 
-HiAi builds focused tools for working with AI agents: shared knowledge, portable plugins, observability, and a shared UI kit.
+[HiAi](https://hiai.gg) · [DocsMint Cloud](https://docsmint.com) · [Agent Plugins](https://agent-plugins.org/) · [Contact](mailto:hiai@webs.cool)
 
-Most projects are designed to stay small, understandable, self-hostable, and easy to connect through APIs, MCP, and CLI tools.
+## Start here
 
----
+| Project | What you can do |
+| --- | --- |
+| **[DocsMint](https://github.com/HiAi-gg/docsmint)** | Self-host a knowledge base where people write in Markdown or a rich editor and agents search and edit the same documents through MCP or REST. |
+| **[HiAi Connect](https://github.com/HiAi-gg/hiai-connect)** | Connect an account once, choose which resources an agent can access, and decide which actions need your approval. |
+| **[HiAi Observe](https://github.com/HiAi-gg/hiai-observe)** | Investigate failures with LLM traces, application errors, logs, and uptime checks in one place. |
 
-## Active Projects
+Using **DeepSeek Harness**? [Open DocsMint in the sidebar](https://github.com/HiAi-gg/dsh-docsmint) and give your agent five tools for working with your documents.
 
-### AI & Agent Infrastructure
+## Portable agent plugins
 
-| Project | Description | License | Status |
-|---|---|---|---|
-| **[DocsMint](https://github.com/HiAi-gg/docsmint)** | Self-hosted AI-native knowledge workspace for people, applications, and agents. Rich editing, automatic embeddings, multilingual hybrid search, GraphRAG, REST API, TypeScript SDK, CLI, and MCP server. | Apache-2.0 | **Active** |
-| **[hiai-observe](https://github.com/HiAi-gg/hiai-observe)** | Lightweight all-in-one observability for applications and AI agents: errors, uptime, infrastructure, logs, OpenTelemetry, Sentry-compatible ingest, LLM tracing, MCP, CLI, and SDK. | MIT | **Active** |
+Package skills, MCP servers, and CLI tools for reuse across compatible coding agents.
 
----
+1. [Browse Agent Plugins](https://github.com/HiAi-gg/agent-plugins) to find an integration or explore a working example.
+2. [Build a plugin](https://github.com/HiAi-gg/agent-plugins-builder) from an existing agent setup or a configuration file.
+3. [Run Plugin Doctor](https://github.com/HiAi-gg/agent-plugins-doctor) to catch compatibility issues and fix common packaging errors before release.
 
-### Agent Plugins
+## Libraries
 
-A portable tooling ecosystem for packaging **Agent Skills, MCP servers, and CLI integrations** so they can be reused across compatible AI coding environments.
+- **[HiAi UI](https://github.com/HiAi-gg/hiai-ui)** provides reusable Svelte 5 components and design tokens built with Tailwind CSS 4 and Bits UI.
+- **[HiAi SDK](https://github.com/HiAi-gg/hiai-sdk)** provides TypeScript schemas, an HTTP client, and server utilities for HiAi applications.
 
-| Project | Description | License | Status |
-|---|---|---|---|
-| **[agent-plugins](https://github.com/HiAi-gg/agent-plugins)** | Curated collection of portable Agent Plugins with trusted integrations, focused Agent Skills, safe defaults, and reproducible builds. | MIT | **Active** |
-| **[agent-plugins-builder](https://github.com/HiAi-gg/agent-plugins-builder)** | CLI for creating, migrating, and packaging portable Agent Plugins from declarative configs, existing agent setups, skills, and MCP servers. | MIT | **Active** |
-| **[agent-plugins-doctor](https://github.com/HiAi-gg/agent-plugins-doctor)** | Validation and diagnostics CLI for Agent Plugins. Checks compatibility and structure, explains problems, and safely fixes supported issues. | MIT | **Active** |
+<details>
+<summary>Archived projects</summary>
 
-Learn more about the portable format at **[agent-plugins.org](https://agent-plugins.org/)**.
+[HiAi OpenCode](https://github.com/HiAi-gg/hiai-opencode) (OpenCode 1.x only) · [Bobcode](https://github.com/HiAi-gg/hiai-bobcode) · [HiAi Store](https://github.com/HiAi-gg/hiai-store)
 
----
-
-## Shared UI
-
-| Project | Description | License | Status |
-|---|---|---|---|
-| **[hiai-ui](https://github.com/HiAi-gg/hiai-ui)** | Shared Svelte design system, tokens, primitives, and reusable application components used across HiAi products. | MIT | **Maintained** |
+</details>
 
 ---
 
-## Frozen Projects
-
-These repositories remain available as open source, but are not currently under active development.
-
-| Project | Description | License | Status |
-|---|---|---|---|
-| **[hiai-opencode](https://github.com/HiAi-gg/hiai-opencode)** | Multi-agent plugin for OpenCode 1.x. Frozen after OpenCode 2.0: 1.x plugins do not load, and this package is not ported. Last release 0.6.6. | MIT | **Frozen** |
-| **[hiai-store](https://github.com/HiAi-gg/hiai-store)** | Multi-tenant e-commerce platform with storefront, merchant administration, checkout, payments, shipping, and product infrastructure. | MIT | **Frozen** |
-
----
-
-## Archived
-
-| Project | Description | License | Status |
-|---|---|---|---|
-| **[hiai-bobcode](https://github.com/HiAi-gg/hiai-bobcode)** | Former standalone multi-agent coding environment. Superseded by **hiai-opencode**, which is frozen on the OpenCode 1.x plugin API. | MIT | **Archived** |
-
----
-
-## What Connects These Projects
-
-HiAi projects are independent tools, not pieces of one mandatory framework.
-
-Where it makes sense, they share a few principles:
-
-- **AI-native interfaces** — APIs, MCP, CLI, and agent-friendly workflows are first-class features.
-- **Small and understandable** — avoid unnecessary infrastructure and abstraction.
-- **Self-hosting** — important data and services should be able to run on infrastructure you control.
-- **Portability** — avoid locking workflows to one model, agent, or vendor.
-- **Composable tools** — projects should remain useful independently and integrate cleanly when used together.
-- **Reproducible development** — explicit configuration, automated validation, and predictable builds.
-- **Permissive open source** — public projects use MIT or Apache-2.0 licensing.
-
----
-
-## Built With Agents
-
-A large part of HiAi is developed by one human working together with multiple AI agents.
-
-The goal is not simply to generate more code. HiAi explores what software development looks like when agents can research, implement, review, test, operate browsers, use shared knowledge, and work through explicit quality gates.
-
-**One human + many agents.**
-
----
-
-## Links
-
-- **Website:** [hiai.gg](https://hiai.gg)
-- **DocsMint:** [docsmint.com](https://docsmint.com)
-- **GitHub:** [github.com/HiAi-gg](https://github.com/HiAi-gg)
-- **Contact:** hiai@webs.cool
-
----
-
-Built by one human + many agents ❤️
+**Built by one human + many agents.** We use these tools to share project knowledge, review changes, and investigate failures in our own software.
